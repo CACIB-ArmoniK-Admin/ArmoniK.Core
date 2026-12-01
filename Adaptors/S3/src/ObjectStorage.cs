@@ -219,7 +219,7 @@ public class ObjectStorage : IObjectStorage
                                                    .ConfigureAwait(false)))
                 .ToDictionaryAsync(tuple => tuple.id,
                                    tuple => tuple.Item2,
-                                   cancellationToken)
+                                   cancellationToken: cancellationToken)
                 .ConfigureAwait(false);
 
   private async Task<GetObjectResponse> GetObjectStream(string            key,
