@@ -62,11 +62,11 @@ public class QueueStorageTests
     switch (className)
     {
       case "ArmoniK.Core.Adapters.Amqp.QueueBuilder":
-        adapterAbsolutePath = "../../../../../../Adaptors/Amqp/src/bin/Debug/net8.0/ArmoniK.Core.Adapters.Amqp.dll";
+        adapterAbsolutePath = "../../../../../../Adaptors/Amqp/src/bin/Debug/net10.0/ArmoniK.Core.Adapters.Amqp.dll";
         break;
 
       case "ArmoniK.Core.Adapters.RabbitMQ.QueueBuilder":
-        adapterAbsolutePath = "../../../../../../Adaptors/RabbitMQ/src/bin/Debug/net8.0/ArmoniK.Core.Adapters.RabbitMQ.dll";
+        adapterAbsolutePath = "../../../../../../Adaptors/RabbitMQ/src/bin/Debug/net10.0/ArmoniK.Core.Adapters.RabbitMQ.dll";
         break;
 
       default:

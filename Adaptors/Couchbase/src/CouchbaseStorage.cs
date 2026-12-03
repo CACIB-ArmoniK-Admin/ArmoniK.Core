@@ -211,7 +211,7 @@ namespace ArmoniK.Core.Adapters.Couchbase
                                                                              .ConfigureAwait(false)))
                   .ToDictionaryAsync(kvp => kvp.Key,
                                      kvp => kvp.Value,
-                                     cancellationToken)
+                                     cancellationToken: cancellationToken)
                   .ConfigureAwait(false);
 
     private async Task<long?> GetSizeAsync(byte[] id, CancellationToken cancellationToken)
